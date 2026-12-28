@@ -35,7 +35,7 @@
   "bugs": {
     "url": "https://github.com/Infinity8sailor/Sharingan-Spinners/issues"
   },
-  "homepage": "https://github.com/Infinity8sailor/Sharingan-Spinners#readme",
+  "homepage": "https://sharingan-spinners.vercel.app",
   "scripts": {
     "build": "tsup",
     "lint": "tsc --noEmit",
