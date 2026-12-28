@@ -30,12 +30,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/VaibhavDasharathe/sharingan-spinners.git"
+    "url": "git+https://github.com/Infinity8sailor/Sharingan-Spinners.git"
   },
   "bugs": {
-    "url": "https://github.com/VaibhavDasharathe/sharingan-spinners/issues"
+    "url": "https://github.com/Infinity8sailor/Sharingan-Spinners/issues"
   },
-  "homepage": "https://github.com/VaibhavDasharathe/sharingan-spinners#readme",
+  "homepage": "https://github.com/Infinity8sailor/Sharingan-Spinners#readme",
   "scripts": {
     "build": "tsup",
     "lint": "tsc --noEmit",
