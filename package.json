@@ -1,6 +1,6 @@
 {
   "name": "sharingan-spinners",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A collection of beautiful, accurate Sharingan and Mangekyou loading spinners for React.",
   "type": "module",
   "main": "./dist/index.cjs",

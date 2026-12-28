@@ -128,4 +128,4 @@ function App() {
 
 ## License
 
-MIT © [Vaibhav Dasharathe](https://github.com/VaibhavDasharathe)
+MIT © [Vaibhav Dasharathe](https://github.com/Infinity8sailor)
